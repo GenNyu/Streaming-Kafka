@@ -1,0 +1,6 @@
+docker exec -it kafka kafka-console-consumer ^
+  --bootstrap-server localhost:9092 ^
+  --topic auth-events ^
+  --from-beginning ^
+  --property print.key=true ^
+  --property key.separator=" | "
